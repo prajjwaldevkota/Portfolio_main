@@ -1,7 +1,7 @@
 const skills = [
-  { label: "Development", value: "TypeScript, React, Next.js, Python, Node.js, FastAPI" },
-  { label: "Data & tools", value: "PostgreSQL, MongoDB, Redis, Git, Docker" },
-  { label: "IT & automation", value: "PowerShell, Intune, Autopilot, Active Directory" },
+  { label: "Identity & access", value: "Microsoft Entra ID, Active Directory, SCIM provisioning" },
+  { label: "Endpoint security", value: "Intune, Jamf Pro, FileVault, Jamf Protect" },
+  { label: "Automation", value: "PowerShell, Python, Microsoft Graph, Azure Functions" },
 ]
 
 export function Skills() {

@@ -9,10 +9,10 @@ export function Hero() {
         <p className="text-sm text-body">Toronto, Canada</p>
       </div>
       <h1 id="intro-heading">Prajjwal Devkota<span className="text-muted">.</span></h1>
-      <p className="mt-4 text-lg sm:text-xl text-secondary">Full-stack developer & IT systems analyst</p>
+      <p className="mt-4 text-lg sm:text-xl text-secondary">IT support analyst with an interest in cybersecurity</p>
       <p className="mt-5 max-w-xl text-body leading-relaxed">
-        I build web applications and keep IT systems running.
-        Working with React, TypeScript, Python, and the occasional PowerShell script.
+        I help people get back to work when their devices or accounts give them trouble.
+        I’m especially interested in how we protect those devices and decide who has access.
       </p>
       <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4 text-sm">
         <a href="#projects" className="primary-link">

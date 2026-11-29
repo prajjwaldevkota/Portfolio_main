@@ -5,19 +5,13 @@ import { GeistMono } from "geist/font/mono"
 import { ThemeProvider } from "@/components/theme-provider"
 import "./globals.css"
 
+const title = "Prajjwal Devkota — IT Support & Cybersecurity"
+const description = "Toronto IT support analyst Prajjwal Devkota shares his work in identity management, endpoint security, and automation, alongside personal projects including TCF Writing."
+
 export const metadata: Metadata = {
-  title: "Prajjwal Devkota — Full-Stack Developer",
-  description: "Full-Stack Developer specializing in React, TypeScript, Node.js, and Python. View portfolio, explore projects, and get in touch.",
-  keywords: [
-    "Full Stack Developer",
-    "React Developer",
-    "TypeScript",
-    "Node.js",
-    "Python",
-    "Web Development",
-    "Portfolio",
-    "Software Engineer"
-  ],
+  title,
+  description,
+  keywords: ["IT support", "Cybersecurity", "Endpoint security", "Identity management", "PowerShell", "Toronto"],
   authors: [{ name: "Prajjwal Devkota" }],
   creator: "Prajjwal Devkota",
   publisher: "Prajjwal Devkota",
@@ -34,8 +28,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://devkotaprajjwal.com.np",
-    title: "Prajjwal Devkota — Full-Stack Developer",
-    description: "Full-stack developer and IT systems analyst based in Toronto. Projects, experience, and contact information.",
+    title,
+    description,
     siteName: "Prajjwal Devkota Portfolio",
   },
   robots: {

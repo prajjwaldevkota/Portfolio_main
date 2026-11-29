@@ -36,10 +36,20 @@ export function Projects() {
           GitHub <ArrowUpRight size={14} aria-hidden="true" />
         </a>
       </div>
+      <article className="mb-6 rounded-lg border border-divider bg-surface p-6 sm:p-8">
+        <h3 className="text-2xl font-medium tracking-tight text-foreground">TCF Writing</h3>
+        <p className="mt-3 max-w-xl text-sm leading-7 text-body">
+          A French writing practice tool for the Test de connaissance du français (TCF).
+          Work through the three writing tasks, get AI feedback on your answers,
+          and revisit mistakes before your next practice session.
+        </p>
+        <a href="https://writingtcf.vercel.app/" target="_blank" rel="noopener noreferrer" className="primary-link mt-5 text-sm">
+          Try TCF Writing <ArrowUpRight size={15} aria-hidden="true" />
+        </a>
+      </article>
       <div className="divide-y divide-divider">
-        {projects.map((project, index) => (
-          <article key={project.title} className="grid grid-cols-[24px_1fr] gap-4 sm:gap-6 py-7 first:pt-0 last:pb-0">
-            <span aria-hidden="true" className="font-mono text-xs text-muted pt-1.5">0{index + 1}</span>
+        {projects.map((project) => (
+          <article key={project.title} className="py-7 last:pb-0">
             <div>
               <h3 className="text-lg font-medium text-foreground">{project.title}</h3>
               <p className="mt-2 max-w-xl text-sm leading-7 text-body">{project.description}</p>
