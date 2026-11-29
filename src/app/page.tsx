@@ -13,8 +13,8 @@ export default function Page() {
       <Header />
       <main id="main" className="page-width">
         <Hero />
-        <Projects />
         <Experience />
+        <Projects />
         <About />
         <Contact />
       </main>

@@ -8,12 +8,12 @@ const experiences = [
     description:
       "Supporting Toronto office IT, resolving Ivanti service requests, and working with the analytics team on cloud development and automation.",
     highlights: [
+      "Managing application access in Microsoft Entra ID and integrating Reclaim AI with Microsoft 365 through SCIM provisioning and directory synchronization.",
+      "Managing macOS devices with Jamf Pro, including software packaging, configuration profiles, FileVault encryption, and Jamf Protect.",
       "Working with the analytics team to migrate a project from Hugging Face to Azure.",
       "Developing Azure Functions and CI/CD workflows to automate deployments.",
       "Building Python and PowerShell scripts with Microsoft Graph and REST APIs to automate repetitive administrative tasks and user onboarding/offboarding.",
       "Using AI developer tools to build internal diagnostic tools and streamline ticket triage.",
-      "Integrating Reclaim AI with Microsoft 365 through SCIM provisioning and directory synchronization, and managing application access in Entra ID.",
-      "Managing macOS devices with Jamf Pro, including software packaging, configuration profiles, FileVault encryption, and Jamf Protect.",
     ],
   },
   {
